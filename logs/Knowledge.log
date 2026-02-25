@@ -1,0 +1,967 @@
+2026-02-25 10:30:03,582 - Knowledge - INFO - Created shared MongoDB connection pool
+2026-02-25 10:30:04,286 - Knowledge - INFO - Starting Knowledge Graph processing with 20 threads
+2026-02-25 10:30:04,488 - Knowledge - INFO - Initial configuration: chunk_size=65536, max_cache_size=500
+2026-02-25 10:30:04,731 - Knowledge - INFO - Knowledge Graph concurrency configuration: workers=20, max_batch_size=10, max_concurrent_llm_calls=50
+2026-02-25 10:30:06,516 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2026-02-25 10:30:06,727 - Knowledge - WARNING - ❌ load_from_redis method not found - Redis support not attached
+2026-02-25 10:30:06,890 - Knowledge - INFO - load persisted knowledge: begin
+2026-02-25 10:30:07,076 - Knowledge - INFO - Loaded 0 files from persisted knowledge
+2026-02-25 10:30:07,253 - Knowledge - INFO - load persisted knowledge: end
+2026-02-25 10:30:07,420 - Knowledge - WARNING - No persisted knowledge found. Files will be queued during start()
+2026-02-25 10:30:07,599 - Knowledge - INFO - Redis support added with prefix knowledge:b6267bb:
+2026-02-25 10:30:08,116 - Knowledge - INFO - Starting knowledge initialization for ID: F48iLc-b6267bb
+2026-02-25 10:30:08,298 - Knowledge - INFO - 🔍 Checking Redis for build_id: b6267bb
+2026-02-25 10:30:08,484 - Knowledge - INFO - 🔍 Full session ID: F48iLc-b6267bb
+2026-02-25 10:30:08,662 - Knowledge - INFO - 🔍 Redis prefix will be: knowledge:b6267bb:
+2026-02-25 10:30:08,856 - Knowledge - INFO - 🔍 Using attached load_from_redis() method
+2026-02-25 10:30:09,035 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2026-02-25 10:30:09,217 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b6267bb
+2026-02-25 10:30:09,436 - Knowledge - WARNING - ❌ No Redis cache found
+2026-02-25 10:30:09,655 - Knowledge - INFO - 📁 Loading knowledge from disk...
+2026-02-25 10:30:09,887 - Knowledge - INFO - load persisted docinfo: begin
+2026-02-25 10:30:10,060 - Knowledge - INFO - load persisted docinfo: end
+2026-02-25 10:30:10,263 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2026-02-25 10:30:10,443 - Knowledge - INFO - ✅ load_from_redis method found - attempting Redis load
+2026-02-25 10:30:10,677 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2026-02-25 10:30:10,839 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b6267bb
+2026-02-25 10:30:11,025 - Knowledge - WARNING - ❌ No Redis cache found
+2026-02-25 10:30:11,220 - Knowledge - INFO - ❌ Redis load returned False - falling back to file loading
+2026-02-25 10:30:11,447 - Knowledge - INFO - load persisted knowledge: begin
+2026-02-25 10:30:11,652 - Knowledge - INFO - Loaded 0 files from persisted knowledge
+2026-02-25 10:30:11,816 - Knowledge - INFO - load persisted knowledge: end
+2026-02-25 10:30:11,964 - Knowledge - INFO - 📁 Disk load complete in 2.13s
+2026-02-25 10:30:12,171 - Knowledge - INFO - Populating ingest queue with source files...
+2026-02-25 10:30:12,497 - Knowledge - INFO - Added 197 files from /app/data/T0015/326185/b6267bb/axios-326185 to ingest queue
+2026-02-25 10:30:12,688 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 160, Duration: 0ms
+2026-02-25 10:30:12,884 - Knowledge - INFO - Worker kw1 created using shared MongoDB connection pool
+2026-02-25 10:30:13,073 - Knowledge - INFO - knowledge worker kw1 start
+2026-02-25 10:30:13,073 - Knowledge - INFO - Worker kw2 created using shared MongoDB connection pool
+2026-02-25 10:30:13,269 - Knowledge - INFO - [kw1] Queue=197, InProgress=0, PendingWorkers=0/1, Completed=0/197 (0.0%)
+2026-02-25 10:30:13,373 - Knowledge - INFO - knowledge worker kw2 start
+2026-02-25 10:30:13,375 - Knowledge - INFO - Worker kw3 created using shared MongoDB connection pool
+2026-02-25 10:30:13,465 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=197, active_workers=0/2
+2026-02-25 10:30:13,600 - Knowledge - INFO - [kw2] Queue=197, InProgress=0, PendingWorkers=0/2, Completed=0/197 (0.0%)
+2026-02-25 10:30:13,673 - Knowledge - INFO - knowledge worker kw3 start
+2026-02-25 10:30:13,673 - Knowledge - INFO - Worker kw4 created using shared MongoDB connection pool
+2026-02-25 10:30:13,777 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/326185/b6267bb/axios-326185/COLLABORATOR_GUIDE.md
+2026-02-25 10:30:13,871 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=197, active_workers=1/3
+2026-02-25 10:30:13,954 - Knowledge - INFO - [kw3] Queue=192, InProgress=0, PendingWorkers=1/3, Completed=0/197 (0.0%)
+2026-02-25 10:30:14,067 - Knowledge - INFO - knowledge worker kw4 start
+2026-02-25 10:30:14,069 - Knowledge - INFO - Worker kw5 created using shared MongoDB connection pool
+2026-02-25 10:30:14,155 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/COLLABORATOR_GUIDE.md (ext=.md, size=2941)
+2026-02-25 10:30:14,234 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/adapters/adapters.js
+2026-02-25 10:30:14,345 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=192, active_workers=2/4
+2026-02-25 10:30:14,433 - Knowledge - INFO - [kw4] Queue=187, InProgress=0, PendingWorkers=2/4, Completed=0/197 (0.0%)
+2026-02-25 10:30:14,557 - Knowledge - INFO - knowledge worker kw5 start
+2026-02-25 10:30:14,558 - Knowledge - INFO - Worker kw6 created using shared MongoDB connection pool
+2026-02-25 10:30:14,664 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/defaults/transformResponse.js
+2026-02-25 10:30:14,773 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/adapters/adapters.js (ext=.js, size=1417)
+2026-02-25 10:30:14,864 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/core/AxiosHeaders.js
+2026-02-25 10:30:14,962 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=187, active_workers=3/5
+2026-02-25 10:30:15,034 - Knowledge - INFO - [kw5] Queue=182, InProgress=0, PendingWorkers=3/5, Completed=0/197 (0.0%)
+2026-02-25 10:30:15,111 - Knowledge - INFO - knowledge worker kw6 start
+2026-02-25 10:30:15,111 - Knowledge - INFO - Worker kw7 created using shared MongoDB connection pool
+2026-02-25 10:30:15,193 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/defaults/transformResponse.js (ext=.js, size=1777)
+2026-02-25 10:30:15,295 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/regression/SNYK-JS-AXIOS-1038255.js
+2026-02-25 10:30:15,384 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/core/AxiosHeaders.js (ext=.js, size=13138)
+2026-02-25 10:30:15,497 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/helpers/toFormData.js
+2026-02-25 10:30:15,623 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=182, active_workers=4/6
+2026-02-25 10:30:15,734 - Knowledge - INFO - [kw6] Queue=177, InProgress=0, PendingWorkers=4/6, Completed=0/197 (0.0%)
+2026-02-25 10:30:15,801 - Knowledge - INFO - knowledge worker kw7 start
+2026-02-25 10:30:15,801 - Knowledge - INFO - Worker kw8 created using shared MongoDB connection pool
+2026-02-25 10:30:15,895 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/adapters/error-details.spec.js
+2026-02-25 10:30:15,989 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/regression/SNYK-JS-AXIOS-1038255.js (ext=.js, size=1832)
+2026-02-25 10:30:16,103 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/core/prototypePollution.js
+2026-02-25 10:30:16,181 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/helpers/toFormData.js (ext=.js, size=3341)
+2026-02-25 10:30:16,268 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/cjs/index.js
+2026-02-25 10:30:16,364 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=177, active_workers=5/7
+2026-02-25 10:30:16,446 - Knowledge - INFO - [kw7] Queue=172, InProgress=0, PendingWorkers=5/7, Completed=0/197 (0.0%)
+2026-02-25 10:30:16,554 - Knowledge - INFO - knowledge worker kw8 start
+2026-02-25 10:30:16,554 - Knowledge - INFO - Worker kw9 created using shared MongoDB connection pool
+2026-02-25 10:30:16,631 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/adapters/error-details.spec.js (ext=.js, size=3342)
+2026-02-25 10:30:16,752 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/regression/SNYK-JS-AXIOS-7361793.js
+2026-02-25 10:30:16,839 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/core/prototypePollution.js (ext=.js, size=6863)
+2026-02-25 10:30:16,927 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/helpers/estimateDataURLDecodedBytes.spec.js
+2026-02-25 10:30:17,019 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/cjs/index.js (ext=.js, size=379)
+2026-02-25 10:30:17,110 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/esm/tsconfig.json
+2026-02-25 10:30:17,190 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=172, active_workers=6/8
+2026-02-25 10:30:17,295 - Knowledge - INFO - [kw8] Queue=167, InProgress=0, PendingWorkers=6/8, Completed=0/197 (0.0%)
+2026-02-25 10:30:17,392 - Knowledge - INFO - knowledge worker kw9 start
+2026-02-25 10:30:17,392 - Knowledge - INFO - Worker kw10 created using shared MongoDB connection pool
+2026-02-25 10:30:17,480 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/adapters/fetch.js
+2026-02-25 10:30:17,596 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/regression/SNYK-JS-AXIOS-7361793.js (ext=.js, size=2512)
+2026-02-25 10:30:17,666 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/core/Axios.js
+2026-02-25 10:30:17,753 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/helpers/estimateDataURLDecodedBytes.spec.js (ext=.js, size=1148)
+2026-02-25 10:30:17,839 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/cjs/package.json
+2026-02-25 10:30:17,956 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/esm/tsconfig.json (ext=.json, size=75)
+2026-02-25 10:30:18,046 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require/index.js
+2026-02-25 10:30:18,155 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=167, active_workers=7/9
+2026-02-25 10:30:18,282 - Knowledge - INFO - [kw9] Queue=162, InProgress=0, PendingWorkers=7/9, Completed=0/197 (0.0%)
+2026-02-25 10:30:18,380 - Knowledge - INFO - knowledge worker kw10 start
+2026-02-25 10:30:18,380 - Knowledge - INFO - Worker kw11 created using shared MongoDB connection pool
+2026-02-25 10:30:18,477 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/adapters/fetch.js (ext=.js, size=14219)
+2026-02-25 10:30:18,604 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/regression/bugs.js
+2026-02-25 10:30:18,715 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/core/Axios.js (ext=.js, size=1716)
+2026-02-25 10:30:18,794 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/helpers/composeSignals.js
+2026-02-25 10:30:18,879 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/cjs/package.json (ext=.json, size=433)
+2026-02-25 10:30:18,961 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/esm/index.ts
+2026-02-25 10:30:19,061 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require/index.js (ext=.js, size=1207)
+2026-02-25 10:30:19,136 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require-default/index.ts
+2026-02-25 10:30:19,229 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=162, active_workers=8/10
+2026-02-25 10:30:19,350 - Knowledge - INFO - [kw10] Queue=157, InProgress=0, PendingWorkers=8/10, Completed=0/197 (0.0%)
+2026-02-25 10:30:19,428 - Knowledge - INFO - knowledge worker kw11 start
+2026-02-25 10:30:19,428 - Knowledge - INFO - Worker kw12 created using shared MongoDB connection pool
+2026-02-25 10:30:19,513 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/adapters/http.js
+2026-02-25 10:30:19,591 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/regression/bugs.js (ext=.js, size=2888)
+2026-02-25 10:30:19,698 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/platform/index.js
+2026-02-25 10:30:19,777 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/helpers/composeSignals.js (ext=.js, size=1086)
+2026-02-25 10:30:19,896 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/cjs/tsconfig.json
+2026-02-25 10:30:19,972 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/esm/index.ts (ext=.ts, size=17092)
+2026-02-25 10:30:20,061 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/esm/package.json
+2026-02-25 10:30:20,145 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require-default/index.ts (ext=.ts, size=1222)
+2026-02-25 10:30:20,229 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts/index.ts
+2026-02-25 10:30:20,311 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=157, active_workers=9/11
+2026-02-25 10:30:20,416 - Knowledge - INFO - [kw11] Queue=152, InProgress=0, PendingWorkers=9/11, Completed=0/197 (0.0%)
+2026-02-25 10:30:20,513 - Knowledge - INFO - knowledge worker kw12 start
+2026-02-25 10:30:20,514 - Knowledge - INFO - Worker kw13 created using shared MongoDB connection pool
+2026-02-25 10:30:20,624 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/adapters/http.js (ext=.js, size=89677)
+2026-02-25 10:30:20,721 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/utils/utils.js
+2026-02-25 10:30:20,812 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/platform/index.js (ext=.js, size=699)
+2026-02-25 10:30:20,917 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/helpers/fromDataURI.js
+2026-02-25 10:30:21,005 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/cjs/tsconfig.json (ext=.json, size=75)
+2026-02-25 10:30:21,078 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require/package.json
+2026-02-25 10:30:21,212 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/esm/package.json (ext=.json, size=313)
+2026-02-25 10:30:21,356 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require-default/index.js
+2026-02-25 10:30:21,441 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts/index.ts (ext=.ts, size=1190)
+2026-02-25 10:30:21,518 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/options.spec.js
+2026-02-25 10:30:21,599 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=152, active_workers=10/12
+2026-02-25 10:30:21,718 - Knowledge - INFO - [kw12] Queue=147, InProgress=0, PendingWorkers=10/12, Completed=0/197 (0.0%)
+2026-02-25 10:30:21,792 - Knowledge - INFO - knowledge worker kw13 start
+2026-02-25 10:30:21,792 - Knowledge - INFO - Worker kw14 created using shared MongoDB connection pool
+2026-02-25 10:30:21,896 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:21,957 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/utils/utils.js (ext=.js, size=6134)
+2026-02-25 10:30:22,035 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/326185/b6267bb/axios-326185/test/unit/helpers/parseProtocol.js
+2026-02-25 10:30:22,160 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/helpers/fromDataURI.js (ext=.js, size=402)
+2026-02-25 10:30:22,236 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/cjs/index.ts
+2026-02-25 10:30:22,316 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require/package.json (ext=.json, size=415)
+2026-02-25 10:30:22,404 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/esm/index.js
+2026-02-25 10:30:22,496 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require-default/index.js (ext=.js, size=1215)
+2026-02-25 10:30:22,651 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts/index.js
+2026-02-25 10:30:22,734 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/options.spec.js (ext=.js, size=4154)
+2026-02-25 10:30:22,818 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/cancel.spec.js
+2026-02-25 10:30:22,982 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=147, active_workers=11/13
+2026-02-25 10:30:23,062 - Knowledge - INFO - [kw13] Queue=142, InProgress=0, PendingWorkers=11/13, Completed=5/197 (2.5%)
+2026-02-25 10:30:23,146 - Knowledge - INFO - knowledge worker kw14 start
+2026-02-25 10:30:23,146 - Knowledge - INFO - Worker kw15 created using shared MongoDB connection pool
+2026-02-25 10:30:23,223 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/COLLABORATOR_GUIDE.md
+2026-02-25 10:30:23,373 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:23,482 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/unit/helpers/parseProtocol.js (ext=.js, size=956)
+2026-02-25 10:30:23,569 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/cjs/package.json
+2026-02-25 10:30:23,683 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/cjs/index.ts (ext=.ts, size=14228)
+2026-02-25 10:30:23,796 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require/tsconfig.json
+2026-02-25 10:30:23,885 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/esm/index.js (ext=.js, size=608)
+2026-02-25 10:30:23,999 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/test.js
+2026-02-25 10:30:24,078 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts/index.js (ext=.js, size=2712)
+2026-02-25 10:30:24,164 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/basicAuth.spec.js
+2026-02-25 10:30:24,250 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/cancel.spec.js (ext=.js, size=3825)
+2026-02-25 10:30:24,367 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/api.spec.js
+2026-02-25 10:30:24,440 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=142, active_workers=12/14
+2026-02-25 10:30:24,558 - Knowledge - INFO - [kw14] Queue=137, InProgress=0, PendingWorkers=12/14, Completed=10/197 (5.1%)
+2026-02-25 10:30:24,638 - Knowledge - INFO - knowledge worker kw15 start
+2026-02-25 10:30:24,638 - Knowledge - INFO - Worker kw16 created using shared MongoDB connection pool
+2026-02-25 10:30:24,753 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/defaults/transformResponse.js
+2026-02-25 10:30:24,875 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/adapters/adapters.js
+2026-02-25 10:30:24,997 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:25,047 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/cjs/package.json (ext=.json, size=293)
+2026-02-25 10:30:25,163 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/esm/package.json
+2026-02-25 10:30:25,264 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require/tsconfig.json (ext=.json, size=11101)
+2026-02-25 10:30:25,367 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require-default/package.json
+2026-02-25 10:30:25,454 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/test.js (ext=.js, size=4846)
+2026-02-25 10:30:25,569 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/headers.spec.js
+2026-02-25 10:30:25,683 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/basicAuth.spec.js (ext=.js, size=2185)
+2026-02-25 10:30:25,769 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/cancel/isCancel.spec.js
+2026-02-25 10:30:25,900 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/api.spec.js (ext=.js, size=2847)
+2026-02-25 10:30:26,006 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/toFlatObject.js
+2026-02-25 10:30:26,113 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=137, active_workers=13/15
+2026-02-25 10:30:26,197 - Knowledge - INFO - [kw15] Queue=132, InProgress=0, PendingWorkers=13/15, Completed=15/197 (7.6%)
+2026-02-25 10:30:26,269 - Knowledge - INFO - knowledge worker kw16 start
+2026-02-25 10:30:26,269 - Knowledge - INFO - Worker kw17 created using shared MongoDB connection pool
+2026-02-25 10:30:26,379 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/adapters/error-details.spec.js
+2026-02-25 10:30:26,473 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/regression/SNYK-JS-AXIOS-1038255.js
+2026-02-25 10:30:26,562 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/core/AxiosHeaders.js
+2026-02-25 10:30:26,671 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:26,733 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/esm/package.json (ext=.json, size=448)
+2026-02-25 10:30:26,815 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require/index.ts
+2026-02-25 10:30:26,896 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require-default/package.json (ext=.json, size=415)
+2026-02-25 10:30:26,973 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts/package.json
+2026-02-25 10:30:27,060 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/headers.spec.js (ext=.js, size=4328)
+2026-02-25 10:30:27,149 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/__helpers.js
+2026-02-25 10:30:27,258 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/cancel/isCancel.spec.js (ext=.js, size=404)
+2026-02-25 10:30:27,380 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/trim.spec.js
+2026-02-25 10:30:27,490 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/toFlatObject.js (ext=.js, size=407)
+2026-02-25 10:30:27,578 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/toArray.js
+2026-02-25 10:30:27,672 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=132, active_workers=14/16
+2026-02-25 10:30:27,794 - Knowledge - INFO - [kw16] Queue=127, InProgress=0, PendingWorkers=14/16, Completed=20/197 (10.2%)
+2026-02-25 10:30:27,902 - Knowledge - INFO - knowledge worker kw17 start
+2026-02-25 10:30:27,904 - Knowledge - INFO - Worker kw18 created using shared MongoDB connection pool
+2026-02-25 10:30:28,001 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/adapters/fetch.js
+2026-02-25 10:30:28,113 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/regression/SNYK-JS-AXIOS-7361793.js
+2026-02-25 10:30:28,210 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/core/prototypePollution.js
+2026-02-25 10:30:28,285 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/helpers/toFormData.js
+2026-02-25 10:30:28,391 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:28,470 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require/index.ts (ext=.ts, size=1214)
+2026-02-25 10:30:28,578 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require-default/tsconfig.json
+2026-02-25 10:30:28,680 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts/package.json (ext=.json, size=415)
+2026-02-25 10:30:28,800 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/requests.spec.js
+2026-02-25 10:30:28,878 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/__helpers.js (ext=.js, size=1051)
+2026-02-25 10:30:28,987 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/cancel/CanceledError.spec.js
+2026-02-25 10:30:29,095 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/trim.spec.js (ext=.js, size=276)
+2026-02-25 10:30:29,190 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/forEach.spec.js
+2026-02-25 10:30:29,278 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/toArray.js (ext=.js, size=330)
+2026-02-25 10:30:29,347 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/core/transformData.spec.js
+2026-02-25 10:30:29,465 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=127, active_workers=15/17
+2026-02-25 10:30:29,554 - Knowledge - INFO - [kw17] Queue=122, InProgress=0, PendingWorkers=15/17, Completed=25/197 (12.7%)
+2026-02-25 10:30:29,639 - Knowledge - INFO - knowledge worker kw18 start
+2026-02-25 10:30:29,639 - Knowledge - INFO - Worker kw19 created using shared MongoDB connection pool
+2026-02-25 10:30:29,758 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/adapters/http.js
+2026-02-25 10:30:29,835 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/regression/bugs.js
+2026-02-25 10:30:29,927 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/core/Axios.js
+2026-02-25 10:30:30,001 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/helpers/estimateDataURLDecodedBytes.spec.js
+2026-02-25 10:30:30,079 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/cjs/index.js
+2026-02-25 10:30:30,170 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:30,247 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require-default/tsconfig.json (ext=.json, size=11101)
+2026-02-25 10:30:30,350 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts/tsconfig.json
+2026-02-25 10:30:30,433 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/requests.spec.js (ext=.js, size=14027)
+2026-02-25 10:30:30,539 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/defaults.spec.js
+2026-02-25 10:30:30,629 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/cancel/CanceledError.spec.js (ext=.js, size=901)
+2026-02-25 10:30:30,722 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/isX.spec.js
+2026-02-25 10:30:30,806 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/forEach.spec.js (ext=.js, size=1215)
+2026-02-25 10:30:30,922 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/progress.spec.js
+2026-02-25 10:30:30,997 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/core/transformData.spec.js (ext=.js, size=1414)
+2026-02-25 10:30:31,112 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/validator.spec.js
+2026-02-25 10:30:31,199 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=122, active_workers=16/18
+2026-02-25 10:30:31,279 - Knowledge - INFO - [kw18] Queue=117, InProgress=0, PendingWorkers=16/18, Completed=30/197 (15.2%)
+2026-02-25 10:30:31,385 - Knowledge - INFO - knowledge worker kw19 start
+2026-02-25 10:30:31,385 - Knowledge - INFO - Worker kw20 created using shared MongoDB connection pool
+2026-02-25 10:30:31,598 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/utils/utils.js
+2026-02-25 10:30:31,734 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/platform/index.js
+2026-02-25 10:30:31,830 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/helpers/composeSignals.js
+2026-02-25 10:30:31,910 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/cjs/package.json
+2026-02-25 10:30:32,015 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 289, Duration: 0ms
+2026-02-25 10:30:32,022 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/esm/tsconfig.json
+2026-02-25 10:30:32,183 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts/tsconfig.json (ext=.json, size=11101)
+2026-02-25 10:30:32,276 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/transform.spec.js
+2026-02-25 10:30:32,361 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/defaults.spec.js (ext=.js, size=6246)
+2026-02-25 10:30:32,440 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/cancel/CancelToken.spec.js
+2026-02-25 10:30:32,534 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/isX.spec.js (ext=.js, size=2502)
+2026-02-25 10:30:32,608 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/kindOfTest.js
+2026-02-25 10:30:32,692 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/progress.spec.js (ext=.js, size=3196)
+2026-02-25 10:30:32,784 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/core/mergeConfig.spec.js
+2026-02-25 10:30:32,926 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/validator.spec.js (ext=.js, size=1231)
+2026-02-25 10:30:33,138 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=117, active_workers=17/19
+2026-02-25 10:30:33,231 - Knowledge - INFO - [kw19] Queue=112, InProgress=0, PendingWorkers=17/19, Completed=31/197 (15.7%)
+2026-02-25 10:30:33,351 - Knowledge - INFO - knowledge worker kw20 start
+2026-02-25 10:30:33,539 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/helpers/parseProtocol.js
+2026-02-25 10:30:33,677 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/unit/helpers/fromDataURI.js
+2026-02-25 10:30:33,775 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/cjs/tsconfig.json
+2026-02-25 10:30:33,855 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/toFormData.spec.js
+2026-02-25 10:30:33,855 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 1840ms
+2026-02-25 10:30:33,976 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/esm/index.ts
+2026-02-25 10:30:34,179 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/transform.spec.js (ext=.js, size=5584)
+2026-02-25 10:30:34,298 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/formdata.spec.js
+2026-02-25 10:30:34,399 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/cancel/CancelToken.spec.js (ext=.js, size=3145)
+2026-02-25 10:30:34,494 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/merge.spec.js
+2026-02-25 10:30:34,602 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/kindOfTest.js (ext=.js, size=285)
+2026-02-25 10:30:34,700 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/instance.spec.js
+2026-02-25 10:30:34,793 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/core/mergeConfig.spec.js (ext=.js, size=13234)
+2026-02-25 10:30:34,915 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/isAxiosError.spec.js
+2026-02-25 10:30:35,075 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=112, active_workers=18/20
+2026-02-25 10:30:35,172 - Knowledge - INFO - [kw20] Queue=107, InProgress=0, PendingWorkers=18/20, Completed=32/197 (16.2%)
+2026-02-25 10:30:35,360 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/cjs/package.json
+2026-02-25 10:30:35,507 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/cjs/index.ts
+2026-02-25 10:30:35,558 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/toFormData.spec.js (ext=.js, size=3628)
+2026-02-25 10:30:35,675 - Knowledge - INFO - Progress: 15.2% | Files: 32/197 | Rate: 1.12 files/sec | Queue: 107
+2026-02-25 10:30:35,676 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/formDataToJSON.spec.js
+2026-02-25 10:30:35,677 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 288, Duration: 0ms
+2026-02-25 10:30:35,760 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require/package.json
+2026-02-25 10:30:35,938 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/formdata.spec.js (ext=.js, size=434)
+2026-02-25 10:30:36,059 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/interceptors.spec.js
+2026-02-25 10:30:36,170 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/merge.spec.js (ext=.js, size=2528)
+2026-02-25 10:30:36,259 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/kindOf.js
+2026-02-25 10:30:36,380 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/instance.spec.js (ext=.js, size=3903)
+2026-02-25 10:30:36,467 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/core/settle.spec.js
+2026-02-25 10:30:36,584 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/isAxiosError.spec.js (ext=.js, size=798)
+2026-02-25 10:30:36,757 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=107, active_workers=19/20
+2026-02-25 10:30:36,939 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/typings/esm/package.json
+2026-02-25 10:30:37,018 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/spread.spec.js
+2026-02-25 10:30:37,176 - Knowledge - INFO - [kw1] Queue=102, InProgress=0, PendingWorkers=19/20, Completed=35/197 (17.8%)
+2026-02-25 10:30:37,224 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/formDataToJSON.spec.js (ext=.js, size=1681)
+2026-02-25 10:30:37,302 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/326185/b6267bb/axios-326185/test/manual/promise.js
+2026-02-25 10:30:37,302 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:37,302 - Knowledge - INFO - [kw3] Queue=102, InProgress=0, PendingWorkers=19/20, Completed=38/197 (19.3%)
+2026-02-25 10:30:37,303 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 1626ms
+2026-02-25 10:30:37,373 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require/tsconfig.json
+2026-02-25 10:30:37,557 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/interceptors.spec.js (ext=.js, size=18778)
+2026-02-25 10:30:37,664 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/extend.spec.js
+2026-02-25 10:30:37,786 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/kindOf.js (ext=.js, size=311)
+2026-02-25 10:30:37,859 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/core/buildFullPath.spec.js
+2026-02-25 10:30:37,951 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/core/settle.spec.js (ext=.js, size=2273)
+2026-02-25 10:30:38,052 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/isURLSameOrigin.spec.js
+2026-02-25 10:30:38,301 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/spread.spec.js (ext=.js, size=447)
+2026-02-25 10:30:38,395 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=102, active_workers=20/20
+2026-02-25 10:30:38,479 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/promise.spec.js
+2026-02-25 10:30:38,607 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/manual/promise.js (ext=.js, size=17952)
+2026-02-25 10:30:38,688 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require/index.js
+2026-02-25 10:30:38,814 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=102, active_workers=20/20
+2026-02-25 10:30:38,899 - Knowledge - INFO - Progress: 17.3% | Files: 39/197 | Rate: 1.21 files/sec | Queue: 97
+2026-02-25 10:30:38,900 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/326185/b6267bb/axios-326185/mise.toml
+2026-02-25 10:30:38,901 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 290, Duration: 0ms
+2026-02-25 10:30:38,985 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require/index.ts
+2026-02-25 10:30:39,198 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/extend.spec.js (ext=.js, size=787)
+2026-02-25 10:30:39,275 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/endsWith.js
+2026-02-25 10:30:39,389 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/core/buildFullPath.spec.js (ext=.js, size=1401)
+2026-02-25 10:30:39,490 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/adapter.spec.js
+2026-02-25 10:30:39,582 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/isURLSameOrigin.spec.js (ext=.js, size=381)
+2026-02-25 10:30:39,658 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/parseHeaders.spec.js
+2026-02-25 10:30:39,841 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/promise.spec.js (ext=.js, size=1638)
+2026-02-25 10:30:39,966 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/326185/b6267bb/axios-326185/test/manual/basic.html
+2026-02-25 10:30:40,047 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/esm/package.json
+2026-02-25 10:30:40,239 - Knowledge - INFO - [kw2] Queue=87, InProgress=0, PendingWorkers=20/20, Completed=41/197 (20.8%)
+2026-02-25 10:30:40,366 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/mise.toml (ext=.toml, size=20)
+2026-02-25 10:30:40,437 - Knowledge - INFO - [kw5] Queue=87, InProgress=0, PendingWorkers=20/20, Completed=41/197 (20.8%)
+2026-02-25 10:30:40,438 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:30:40,438 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:30:40,439 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 1538ms
+2026-02-25 10:30:40,746 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/endsWith.js (ext=.js, size=311)
+2026-02-25 10:30:40,836 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/core/AxiosError.spec.js
+2026-02-25 10:30:40,919 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/adapter.spec.js (ext=.js, size=2320)
+2026-02-25 10:30:41,023 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/cookies.spec.js
+2026-02-25 10:30:41,107 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/parseHeaders.spec.js (ext=.js, size=1427)
+2026-02-25 10:30:41,175 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/xsrf.spec.js
+2026-02-25 10:30:41,284 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/manual/basic.html (ext=.html, size=561)
+2026-02-25 10:30:41,370 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/esm/index.js
+2026-02-25 10:30:41,485 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=87, active_workers=20/20
+2026-02-25 10:30:41,579 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/326185/b6267bb/axios-326185/package.json
+2026-02-25 10:30:41,663 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=87, active_workers=20/20
+2026-02-25 10:30:41,755 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/326185/b6267bb/axios-326185/karma.conf.cjs
+2026-02-25 10:30:41,843 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/326185/b6267bb/axios-326185/rollup.config.js
+2026-02-25 10:30:41,951 - Knowledge - INFO - Progress: 19.8% | Files: 44/197 | Rate: 1.24 files/sec | Queue: 87
+2026-02-25 10:30:41,952 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:41,953 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 290, Duration: 0ms
+2026-02-25 10:30:42,187 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/core/AxiosError.spec.js (ext=.js, size=4589)
+2026-02-25 10:30:42,262 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/isAbsoluteURL.spec.js
+2026-02-25 10:30:42,348 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/cookies.spec.js (ext=.js, size=1102)
+2026-02-25 10:30:42,463 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/buildURL.spec.js
+2026-02-25 10:30:42,565 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/xsrf.spec.js (ext=.js, size=4112)
+2026-02-25 10:30:42,685 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/326185/b6267bb/axios-326185/test/manual/fixture.json
+2026-02-25 10:30:42,771 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require-default/package.json
+2026-02-25 10:30:42,990 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/package.json (ext=.json, size=7358)
+2026-02-25 10:30:43,177 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/326185/b6267bb/axios-326185/tsconfig.json
+2026-02-25 10:30:43,255 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/326185/b6267bb/axios-326185/index.js
+2026-02-25 10:30:43,339 - Knowledge - INFO - [kw4] Queue=79, InProgress=0, PendingWorkers=20/20, Completed=49/197 (24.9%)
+2026-02-25 10:30:43,463 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require-default/index.ts
+2026-02-25 10:30:43,577 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:30:43,577 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:30:43,578 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 1625ms
+2026-02-25 10:30:43,776 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/isAbsoluteURL.spec.js (ext=.js, size=914)
+2026-02-25 10:30:43,863 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/bind.spec.js
+2026-02-25 10:30:43,944 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/buildURL.spec.js (ext=.js, size=2949)
+2026-02-25 10:30:44,019 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/326185/b6267bb/axios-326185/test/manual/progress.html
+2026-02-25 10:30:44,102 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/manual/fixture.json (ext=.json, size=21)
+2026-02-25 10:30:44,191 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require-default/tsconfig.json
+2026-02-25 10:30:44,262 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/326185/b6267bb/axios-326185/webpack.config.js
+2026-02-25 10:30:44,352 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/tsconfig.json (ext=.json, size=141)
+2026-02-25 10:30:44,453 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/index.js (ext=.js, size=684)
+2026-02-25 10:30:44,557 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=79, active_workers=20/20
+2026-02-25 10:30:44,673 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/bind.spec.js (ext=.js, size=282)
+2026-02-25 10:30:44,763 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/defaults/index.js
+2026-02-25 10:30:44,855 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/adapters/http.js
+2026-02-25 10:30:44,933 - Knowledge - INFO - Progress: 24.4% | Files: 53/197 | Rate: 1.38 files/sec | Queue: 79
+2026-02-25 10:30:44,947 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:44,960 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:44,962 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:44,962 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:44,969 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:44,978 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:45,039 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:45,117 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts-require-default/index.js
+2026-02-25 10:30:45,193 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/combineURLs.spec.js
+2026-02-25 10:30:45,313 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/manual/progress.html (ext=.html, size=1097)
+2026-02-25 10:30:45,385 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/326185/b6267bb/axios-326185/test/helpers/server.js
+2026-02-25 10:30:45,604 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/webpack.config.js (ext=.js, size=575)
+2026-02-25 10:30:45,704 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/326185/b6267bb/axios-326185/CONTRIBUTORS.md
+2026-02-25 10:30:45,786 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/326185/b6267bb/axios-326185/gulpfile.js
+2026-02-25 10:30:45,876 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:30:45,998 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:46,004 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 288, Duration: 0ms
+2026-02-25 10:30:46,068 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/adapters/fetch.js
+2026-02-25 10:30:46,154 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/adapters/adapters.js
+2026-02-25 10:30:46,260 - Knowledge - INFO - [kw6] Queue=75, InProgress=0, PendingWorkers=20/20, Completed=80/197 (40.6%)
+2026-02-25 10:30:46,356 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts/index.ts
+2026-02-25 10:30:46,449 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/api.spec.js
+2026-02-25 10:30:46,549 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/options.spec.js
+2026-02-25 10:30:46,633 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/cancel.spec.js
+2026-02-25 10:30:46,714 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/toFlatObject.js
+2026-02-25 10:30:46,811 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/toArray.js
+2026-02-25 10:30:46,892 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/core/transformData.spec.js
+2026-02-25 10:30:46,993 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/test.js
+2026-02-25 10:30:47,082 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/combineURLs.spec.js (ext=.js, size=929)
+2026-02-25 10:30:47,177 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/326185/b6267bb/axios-326185/test/manual/cors.html
+2026-02-25 10:30:47,281 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/helpers/server.js (ext=.js, size=6107)
+2026-02-25 10:30:47,359 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/326185/b6267bb/axios-326185/MIGRATION_GUIDE.md
+2026-02-25 10:30:47,450 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/CONTRIBUTORS.md (ext=.md, size=629)
+2026-02-25 10:30:47,552 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/326185/b6267bb/axios-326185/ECOSYSTEM.md
+2026-02-25 10:30:47,648 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/cancel/CancelToken.js
+2026-02-25 10:30:47,736 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/validator.spec.js
+2026-02-25 10:30:47,835 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 1830ms
+2026-02-25 10:30:47,957 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/adapters/xhr.js
+2026-02-25 10:30:48,035 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/utils.js
+2026-02-25 10:30:48,122 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=75, active_workers=20/20
+2026-02-25 10:30:48,213 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts/index.js
+2026-02-25 10:30:48,308 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/trim.spec.js
+2026-02-25 10:30:48,410 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/basicAuth.spec.js
+2026-02-25 10:30:48,482 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/cancel/isCancel.spec.js
+2026-02-25 10:30:48,599 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/forEach.spec.js
+2026-02-25 10:30:48,688 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/progress.spec.js
+2026-02-25 10:30:48,772 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/core/mergeConfig.spec.js
+2026-02-25 10:30:48,854 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts/package.json
+2026-02-25 10:30:49,061 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/manual/cors.html (ext=.html, size=540)
+2026-02-25 10:30:49,146 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/326185/b6267bb/axios-326185/test/helpers/retry.js
+2026-02-25 10:30:49,252 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/MIGRATION_GUIDE.md (ext=.md, size=21742)
+2026-02-25 10:30:49,352 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/326185/b6267bb/axios-326185/CODE_OF_CONDUCT.md
+2026-02-25 10:30:49,428 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/ECOSYSTEM.md (ext=.md, size=4028)
+2026-02-25 10:30:49,517 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/cancel/isCancel.js
+2026-02-25 10:30:49,601 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/isAxiosError.spec.js
+2026-02-25 10:30:49,715 - Knowledge - INFO - Progress: 40.6% | Files: 81/197 | Rate: 1.90 files/sec | Queue: 75
+2026-02-25 10:30:49,739 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:49,821 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/adapters/README.md
+2026-02-25 10:30:49,912 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/cancel/CanceledError.js
+2026-02-25 10:30:49,992 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:30:50,072 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/headers.spec.js
+2026-02-25 10:30:50,154 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/isX.spec.js
+2026-02-25 10:30:50,235 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/__helpers.js
+2026-02-25 10:30:50,325 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/cancel/CanceledError.spec.js
+2026-02-25 10:30:50,436 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/kindOfTest.js
+2026-02-25 10:30:50,520 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/instance.spec.js
+2026-02-25 10:30:50,639 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/core/settle.spec.js
+2026-02-25 10:30:50,720 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/module/ts/tsconfig.json
+2026-02-25 10:30:50,819 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:50,892 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/test/helpers/retry.js (ext=.js, size=564)
+2026-02-25 10:30:50,996 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/326185/b6267bb/axios-326185/tslint.json
+2026-02-25 10:30:51,093 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/CODE_OF_CONDUCT.md (ext=.md, size=1749)
+2026-02-25 10:30:51,174 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/defaults/transitional.js
+2026-02-25 10:30:51,275 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/cancel/isCancel.js (ext=.js, size=99)
+2026-02-25 10:30:51,372 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/isURLSameOrigin.spec.js
+2026-02-25 10:30:51,490 - Knowledge - INFO - [kw7] Queue=71, InProgress=0, PendingWorkers=20/20, Completed=90/197 (45.7%)
+2026-02-25 10:30:51,571 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/toFormData.spec.js
+2026-02-25 10:30:51,658 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/adapters/README.md (ext=.md, size=911)
+2026-02-25 10:30:51,770 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/cancel/CanceledError.js (ext=.js, size=618)
+2026-02-25 10:30:51,867 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/core/transformData.js
+2026-02-25 10:30:51,957 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/requests.spec.js
+2026-02-25 10:30:52,035 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/merge.spec.js
+2026-02-25 10:30:52,123 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/defaults.spec.js
+2026-02-25 10:30:52,210 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/cancel/CancelToken.spec.js
+2026-02-25 10:30:52,289 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/kindOf.js
+2026-02-25 10:30:52,374 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/core/buildFullPath.spec.js
+2026-02-25 10:30:52,449 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/adapter.spec.js
+2026-02-25 10:30:52,609 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/formDataToJSON.spec.js
+2026-02-25 10:30:52,782 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:52,847 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/tslint.json (ext=.json, size=167)
+2026-02-25 10:30:52,933 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/326185/b6267bb/axios-326185/README.md
+2026-02-25 10:30:52,980 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 291, Duration: 0ms
+2026-02-25 10:30:53,052 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/defaults/transitional.js (ext=.js, size=160)
+2026-02-25 10:30:53,136 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/core/dispatchRequest.js
+2026-02-25 10:30:53,218 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/cookies.spec.js
+2026-02-25 10:30:53,338 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=71, active_workers=20/20
+2026-02-25 10:30:53,442 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/spread.spec.js
+2026-02-25 10:30:53,562 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:30:53,633 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:30:53,716 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/core/transformData.js (ext=.js, size=776)
+2026-02-25 10:30:53,801 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/transform.spec.js
+2026-02-25 10:30:53,879 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/extend.spec.js
+2026-02-25 10:30:53,956 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/formdata.spec.js
+2026-02-25 10:30:54,041 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/interceptors.spec.js
+2026-02-25 10:30:54,132 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/utils/endsWith.js
+2026-02-25 10:30:54,233 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/core/AxiosError.spec.js
+2026-02-25 10:30:54,335 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/isAbsoluteURL.spec.js
+2026-02-25 10:30:54,439 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/promise.spec.js
+2026-02-25 10:30:54,520 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/manual/promise.js
+2026-02-25 10:30:54,708 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/README.md (ext=.md, size=75780)
+2026-02-25 10:30:54,816 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 1835ms
+2026-02-25 10:30:54,900 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:30:54,994 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/core/settle.js
+2026-02-25 10:30:55,074 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/bind.spec.js
+2026-02-25 10:30:55,295 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/parseHeaders.spec.js
+2026-02-25 10:30:55,548 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/core/mergeConfig.js
+2026-02-25 10:30:56,432 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:30:56,512 - Knowledge - INFO - Progress: 48.2% | Files: 98/197 | Rate: 1.98 files/sec | Queue: 67
+2026-02-25 10:30:56,516 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:30:56,532 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/xsrf.spec.js
+2026-02-25 10:30:56,678 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/manual/basic.html
+2026-02-25 10:30:56,706 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/core/settle.js (ext=.js, size=880)
+2026-02-25 10:30:56,773 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 291, Duration: 0ms
+2026-02-25 10:30:56,956 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/core/AxiosError.js
+2026-02-25 10:30:57,455 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/buildURL.spec.js
+2026-02-25 10:30:57,504 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/core/README.md
+2026-02-25 10:30:57,520 - Knowledge - INFO - [kw8] Queue=67, InProgress=0, PendingWorkers=20/20, Completed=100/197 (50.8%)
+2026-02-25 10:30:57,795 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:30:57,878 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:30:57,880 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 1107ms
+2026-02-25 10:30:57,958 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/core/InterceptorManager.js
+2026-02-25 10:30:58,037 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/manual/progress.html
+2026-02-25 10:30:58,164 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/core/README.md (ext=.md, size=399)
+2026-02-25 10:30:58,229 - Knowledge - INFO - [kw10] Queue=67, InProgress=0, PendingWorkers=20/20, Completed=100/197 (50.8%)
+2026-02-25 10:30:58,246 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=67, active_workers=20/20
+2026-02-25 10:30:58,315 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/specs/helpers/combineURLs.spec.js
+2026-02-25 10:30:58,367 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/cancel/CancelToken.js (small file (2796 bytes))
+2026-02-25 10:30:58,445 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/mise.toml
+2026-02-25 10:30:58,532 - Knowledge - INFO - Progress: 50.3% | Files: 100/197 | Rate: 1.89 files/sec | Queue: 67
+2026-02-25 10:30:58,625 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/manual/fixture.json
+2026-02-25 10:30:58,649 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/core/InterceptorManager.js (ext=.js, size=1594)
+2026-02-25 10:30:58,824 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/core/AxiosHeaders.js
+2026-02-25 10:30:58,905 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=67, active_workers=20/20
+2026-02-25 10:30:58,958 - Knowledge - INFO - [kw12] Queue=67, InProgress=0, PendingWorkers=20/20, Completed=100/197 (50.8%)
+2026-02-25 10:30:59,108 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/manual/cors.html
+2026-02-25 10:30:59,108 - Knowledge - INFO - [kw14] Queue=67, InProgress=0, PendingWorkers=20/20, Completed=100/197 (50.8%)
+2026-02-25 10:30:59,143 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/core/dispatchRequest.js (small file (2211 bytes))
+2026-02-25 10:30:59,290 - Knowledge - INFO - [kw15] Queue=67, InProgress=0, PendingWorkers=20/20, Completed=100/197 (50.8%)
+2026-02-25 10:30:59,290 - Knowledge - INFO - [kw11] Queue=67, InProgress=0, PendingWorkers=20/20, Completed=100/197 (50.8%)
+2026-02-25 10:30:59,409 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:30:59,547 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/package.json
+2026-02-25 10:30:59,547 - Knowledge - INFO - [kw13] Queue=63, InProgress=0, PendingWorkers=20/20, Completed=100/197 (50.8%)
+2026-02-25 10:30:59,565 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:30:59,657 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/core/buildFullPath.js
+2026-02-25 10:30:59,669 - Knowledge - INFO - [kw9] Queue=63, InProgress=0, PendingWorkers=20/20, Completed=100/197 (50.8%)
+2026-02-25 10:30:59,670 - Knowledge - INFO - [kw16] Queue=63, InProgress=0, PendingWorkers=20/20, Completed=100/197 (50.8%)
+2026-02-25 10:30:59,670 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/helpers/server.js
+2026-02-25 10:30:59,848 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=67, active_workers=20/20
+2026-02-25 10:30:59,877 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:31:00,040 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=67, active_workers=20/20
+2026-02-25 10:31:00,237 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=67, active_workers=20/20
+2026-02-25 10:31:00,326 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=67, active_workers=20/20
+2026-02-25 10:31:00,405 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/gulpfile.js (small file (2638 bytes))
+2026-02-25 10:31:00,447 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/browser/classes/URLSearchParams.js
+2026-02-25 10:31:00,458 - Knowledge - INFO - [kw17] Queue=59, InProgress=0, PendingWorkers=20/20, Completed=102/197 (51.8%)
+2026-02-25 10:31:00,508 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:00,542 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/webpack.config.js
+2026-02-25 10:31:00,634 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=63, active_workers=20/20
+2026-02-25 10:31:00,847 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/core/buildFullPath.js (ext=.js, size=783)
+2026-02-25 10:31:00,971 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=63, active_workers=20/20
+2026-02-25 10:31:00,994 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 290, Duration: 0ms
+2026-02-25 10:31:01,099 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=63, active_workers=20/20
+2026-02-25 10:31:01,188 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/test/helpers/retry.js
+2026-02-25 10:31:01,345 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/node/classes/URLSearchParams.js
+2026-02-25 10:31:01,871 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/browser/classes/URLSearchParams.js (ext=.js, size=188)
+2026-02-25 10:31:01,979 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=59, active_workers=20/20
+2026-02-25 10:31:02,083 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/cancel/CancelToken.js
+2026-02-25 10:31:02,196 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/MIGRATION_GUIDE.md
+2026-02-25 10:31:02,466 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/core/Axios.js
+2026-02-25 10:31:02,713 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:31:02,713 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:31:02,723 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:31:02,736 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:31:02,748 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:31:02,748 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 1754ms
+2026-02-25 10:31:02,748 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:31:03,039 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/node/classes/URLSearchParams.js (ext=.js, size=74)
+2026-02-25 10:31:03,139 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/browser/classes/Blob.js
+2026-02-25 10:31:03,461 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/cancel/isCancel.js
+2026-02-25 10:31:03,467 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/tslint.json
+2026-02-25 10:31:03,564 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:31:03,657 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/index.js
+2026-02-25 10:31:03,745 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/cookies.js
+2026-02-25 10:31:03,849 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/core/AxiosError.js (small file (2921 bytes))
+2026-02-25 10:31:03,869 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/toFormData.js
+2026-02-25 10:31:03,951 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/parseHeaders.js
+2026-02-25 10:31:04,108 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/formDataToJSON.js
+2026-02-25 10:31:04,160 - Knowledge - INFO - Progress: 52.8% | Files: 104/197 | Rate: 1.81 files/sec | Queue: 27
+2026-02-25 10:31:04,164 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:31:04,165 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:31:04,285 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/combineURLs.js
+2026-02-25 10:31:04,293 - Knowledge - INFO - [kw19] Queue=27, InProgress=0, PendingWorkers=20/20, Completed=104/197 (52.8%)
+2026-02-25 10:31:04,385 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/node/classes/FormData.js
+2026-02-25 10:31:04,503 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/browser/classes/Blob.js (ext=.js, size=73)
+2026-02-25 10:31:04,613 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/core/dispatchRequest.js
+2026-02-25 10:31:04,904 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/index.js (ext=.js, size=132)
+2026-02-25 10:31:04,929 - Knowledge - INFO - [LLM_CALL] Completed: rollup.config.js:chunk1, Duration: 8332ms, PromptTokens: 2426, CompletionTokens: 327, Cost: $0.00037
+2026-02-25 10:31:05,012 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/cookies.js (ext=.js, size=1399)
+2026-02-25 10:31:05,228 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/progressEventReducer.js
+2026-02-25 10:31:05,303 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/parseHeaders.js (ext=.js, size=1445)
+2026-02-25 10:31:05,421 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/null.js
+2026-02-25 10:31:05,640 - Knowledge - INFO - [kw18] Queue=27, InProgress=0, PendingWorkers=20/20, Completed=104/197 (52.8%)
+2026-02-25 10:31:05,667 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/isAbsoluteURL.js
+2026-02-25 10:31:05,758 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/ZlibHeaderTransformStream.js
+2026-02-25 10:31:05,844 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/combineURLs.js (ext=.js, size=382)
+2026-02-25 10:31:05,938 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=27, active_workers=20/20
+2026-02-25 10:31:06,019 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/node/classes/FormData.js (ext=.js, size=60)
+2026-02-25 10:31:06,142 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/browser/classes/FormData.js
+2026-02-25 10:31:06,226 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/core/settle.js
+2026-02-25 10:31:06,313 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/callbackify.js
+2026-02-25 10:31:06,394 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/rollup.config.js
+2026-02-25 10:31:06,396 - Knowledge - INFO - [LLM_CALL] Completed: karma.conf.cjs:chunk1, Duration: 8518ms, PromptTokens: 4484, CompletionTokens: 363, Cost: $0.00059
+2026-02-25 10:31:06,475 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/formDataToStream.js
+2026-02-25 10:31:06,581 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/progressEventReducer.js (ext=.js, size=1282)
+2026-02-25 10:31:06,670 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/composeSignals.js
+2026-02-25 10:31:06,756 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/null.js (ext=.js, size=56)
+2026-02-25 10:31:06,852 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=27, active_workers=20/20
+2026-02-25 10:31:08,372 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/readBlob.js
+2026-02-25 10:31:07,099 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/ZlibHeaderTransformStream.js (ext=.js, size=688)
+2026-02-25 10:31:07,163 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/resolveConfig.js
+2026-02-25 10:31:07,343 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/node/index.js
+2026-02-25 10:31:07,447 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/browser/classes/FormData.js (ext=.js, size=81)
+2026-02-25 10:31:07,658 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/callbackify.js (ext=.js, size=417)
+2026-02-25 10:31:07,872 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/karma.conf.cjs
+2026-02-25 10:31:07,889 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:31:07,891 - Knowledge - INFO - [kw20] Queue=23, InProgress=0, PendingWorkers=20/20, Completed=105/197 (53.3%)
+2026-02-25 10:31:08,026 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/speedometer.js
+2026-02-25 10:31:08,037 - Knowledge - INFO - [LLM_CALL] Completed: mergeConfig.js:chunk1, Duration: 7293ms, PromptTokens: 2510, CompletionTokens: 245, Cost: $0.00035
+2026-02-25 10:31:08,177 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/trackStream.js
+2026-02-25 10:31:08,300 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/composeSignals.js (ext=.js, size=1460)
+2026-02-25 10:31:07,008 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/isAbsoluteURL.js (ext=.js, size=617)
+2026-02-25 10:31:08,579 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/readBlob.js (ext=.js, size=323)
+2026-02-25 10:31:08,683 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/README.md
+2026-02-25 10:31:08,871 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/throttle.js
+2026-02-25 10:31:09,011 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/node/index.js (ext=.js, size=837)
+2026-02-25 10:31:09,055 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/browser/index.js
+2026-02-25 10:31:09,233 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/isURLSameOrigin.js
+2026-02-25 10:31:09,571 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/toURLEncodedForm.js
+2026-02-25 10:31:09,642 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=23, active_workers=20/20
+2026-02-25 10:31:09,843 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/speedometer.js (ext=.js, size=1094)
+2026-02-25 10:31:09,974 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/lib/core/mergeConfig.js
+2026-02-25 10:31:10,034 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:31:10,057 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:31:10,063 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 273, Duration: 7ms
+2026-02-25 10:31:10,091 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/trackStream.js (ext=.js, size=1764)
+2026-02-25 10:31:10,245 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/HttpStatusCode.js
+2026-02-25 10:31:10,340 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/fromDataURI.js
+2026-02-25 10:31:10,438 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/buildURL.js
+2026-02-25 10:31:10,537 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/README.md (ext=.md, size=351)
+2026-02-25 10:31:10,748 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/throttle.js (ext=.js, size=854)
+2026-02-25 10:31:10,849 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/common/utils.js
+2026-02-25 10:31:10,945 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/browser/index.js (ext=.js, size=310)
+2026-02-25 10:31:11,134 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/isURLSameOrigin.js (ext=.js, size=464)
+2026-02-25 10:31:11,333 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/toURLEncodedForm.js (ext=.js, size=542)
+2026-02-25 10:31:11,602 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/parseProtocol.js
+2026-02-25 10:31:11,875 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/karma.conf.cjs
+2026-02-25 10:31:12,059 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/326185/b6267bb/axios-326185/CONTRIBUTING.md
+2026-02-25 10:31:12,185 - Knowledge - INFO - Processing batch of 5 files
+2026-02-25 10:31:12,185 - Knowledge - INFO - [LLM_CALL] Completed: adapters.js:chunk1, Duration: 11993ms, PromptTokens: 2398, CompletionTokens: 266, Cost: $0.00035
+2026-02-25 10:31:12,310 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/AxiosURLSearchParams.js
+2026-02-25 10:31:12,562 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/HttpStatusCode.js (ext=.js, size=1760)
+2026-02-25 10:31:12,681 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/fromDataURI.js (ext=.js, size=1369)
+2026-02-25 10:31:12,785 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/buildURL.js (ext=.js, size=1592)
+2026-02-25 10:31:12,874 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/estimateDataURLDecodedBytes.js
+2026-02-25 10:31:12,960 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/validator.js
+2026-02-25 10:31:13,061 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/common/utils.js (ext=.js, size=1603)
+2026-02-25 10:31:13,170 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:31:13,291 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/bind.js
+2026-02-25 10:31:13,382 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/axios.js
+2026-02-25 10:31:13,467 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/parseProtocol.js (ext=.js, size=153)
+2026-02-25 10:31:13,548 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/tsconfig.json
+2026-02-25 10:31:13,633 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/CONTRIBUTING.md (ext=.md, size=1215)
+2026-02-25 10:31:13,777 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/rollup.config.js
+2026-02-25 10:31:13,864 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/lib/adapters/adapters.js
+2026-02-25 10:31:13,865 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:31:13,865 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 3839ms
+2026-02-25 10:31:13,950 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/AxiosURLSearchParams.js (ext=.js, size=1471)
+2026-02-25 10:31:14,040 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/spread.js
+2026-02-25 10:31:14,128 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/isAxiosError.js
+2026-02-25 10:31:14,241 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:31:14,365 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/AxiosTransformStream.js
+2026-02-25 10:31:14,451 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:31:14,523 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:31:14,686 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/bind.js (ext=.js, size=444)
+2026-02-25 10:31:14,778 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/326185/b6267bb/axios-326185/SECURITY.md
+2026-02-25 10:31:14,854 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:31:14,945 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/CONTRIBUTORS.md
+2026-02-25 10:31:15,060 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/326185/b6267bb/axios-326185/CHANGELOG.md
+2026-02-25 10:31:15,150 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/index.js
+2026-02-25 10:31:15,400 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/326185/b6267bb/axios-326185/sandbox/client.js
+2026-02-25 10:31:15,589 - Knowledge - INFO - Progress: 57.9% | Files: 116/197 | Rate: 1.74 files/sec | Queue: 15
+2026-02-25 10:31:15,607 - Knowledge - INFO - [LLM_CALL] Completed: fetch.js:chunk1, Duration: 15499ms, PromptTokens: 4582, CompletionTokens: 503, Cost: $0.00066
+2026-02-25 10:31:15,794 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:31:15,897 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/spread.js (ext=.js, size=566)
+2026-02-25 10:31:16,010 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/isAxiosError.js (ext=.js, size=369)
+2026-02-25 10:31:16,112 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/formDataToJSON.js (small file (2166 bytes))
+2026-02-25 10:31:16,183 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:31:16,409 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/resolveConfig.js (small file (2278 bytes))
+2026-02-25 10:31:16,573 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:31:16,660 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/SECURITY.md (ext=.md, size=419)
+2026-02-25 10:31:16,736 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/formDataToStream.js (small file (3029 bytes))
+2026-02-25 10:31:16,817 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/CODE_OF_CONDUCT.md
+2026-02-25 10:31:16,940 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/CHANGELOG.md (ext=.md, size=105490)
+2026-02-25 10:31:17,022 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/gulpfile.js
+2026-02-25 10:31:17,134 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/sandbox/client.js (ext=.js, size=394)
+2026-02-25 10:31:17,252 - Knowledge - INFO - [kw4] Queue=15, InProgress=0, PendingWorkers=20/20, Completed=117/197 (59.4%)
+2026-02-25 10:31:17,375 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/lib/adapters/fetch.js
+2026-02-25 10:31:17,377 - Knowledge - INFO - [LLM_CALL] Completed: utils.js:chunk1, Duration: 13211ms, PromptTokens: 12802, CompletionTokens: 577, Cost: $0.00151
+2026-02-25 10:31:17,578 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:31:17,695 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/deprecatedMethod.js
+2026-02-25 10:31:17,886 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/estimateDataURLDecodedBytes.js (small file (2060 bytes))
+2026-02-25 10:31:17,966 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/validator.js (small file (2867 bytes))
+2026-02-25 10:31:18,133 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/326185/b6267bb/axios-326185/bower.json
+2026-02-25 10:31:18,352 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/README.md
+2026-02-25 10:31:18,439 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/326185/b6267bb/axios-326185/sandbox/client.html
+2026-02-25 10:31:18,550 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/ECOSYSTEM.md
+2026-02-25 10:31:18,631 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/326185/b6267bb/axios-326185/index.d.ts
+2026-02-25 10:31:18,750 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=15, active_workers=20/20
+2026-02-25 10:31:19,047 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/lib/utils.js
+2026-02-25 10:31:19,049 - Knowledge - INFO - [LLM_CALL] Completed: Axios.js:chunk1, Duration: 11159ms, PromptTokens: 3994, CompletionTokens: 479, Cost: $0.00059
+2026-02-25 10:31:19,219 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/deprecatedMethod.js (ext=.js, size=777)
+2026-02-25 10:31:19,493 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/bower.json (ext=.json, size=700)
+2026-02-25 10:31:19,661 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/326185/b6267bb/axios-326185/sandbox/server.js
+2026-02-25 10:31:19,755 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/defaults/transitional.js
+2026-02-25 10:31:19,844 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/326185/b6267bb/axios-326185/examples/get/server.js
+2026-02-25 10:31:20,330 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/lib/core/Axios.js
+2026-02-25 10:31:20,820 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:31:20,836 - Knowledge - INFO - [LLM_CALL] Completed: xhr.js:chunk1, Duration: 16671ms, PromptTokens: 3824, CompletionTokens: 431, Cost: $0.00055
+2026-02-25 10:31:21,014 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:31:21,088 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:31:21,355 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/examples/get/server.js (ext=.js, size=629)
+2026-02-25 10:31:21,725 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/lib/adapters/xhr.js
+2026-02-25 10:31:21,743 - Knowledge - INFO - Async storing batch of 4 embeddings
+2026-02-25 10:31:21,809 - Knowledge - INFO - [LLM_CALL] Completed: http.js:chunk1, Duration: 25292ms, PromptTokens: 13246, CompletionTokens: 852, Cost: $0.00167
+2026-02-25 10:31:21,872 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/lib/axios.js (small file (2558 bytes))
+2026-02-25 10:31:22,069 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/326185/b6267bb/axios-326185/examples/get/index.html
+2026-02-25 10:31:22,274 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/326185/b6267bb/axios-326185/examples/transform-response/index.html
+2026-02-25 10:31:22,409 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/lib/adapters/http.js
+2026-02-25 10:31:22,499 - Knowledge - INFO - [LLM_CALL] Completed: AxiosHeaders.js:chunk1, Duration: 17648ms, PromptTokens: 4548, CompletionTokens: 685, Cost: $0.00073
+2026-02-25 10:31:22,668 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/examples/get/index.html (ext=.html, size=1325)
+2026-02-25 10:31:22,733 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/examples/transform-response/index.html (ext=.html, size=1484)
+2026-02-25 10:31:22,971 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/lib/core/AxiosHeaders.js
+2026-02-25 10:31:22,972 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 272, Duration: 529ms
+2026-02-25 10:31:23,103 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:31:23,183 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/326185/b6267bb/axios-326185/examples/amd/index.html
+2026-02-25 10:31:23,364 - Knowledge - INFO - [kw3] Queue=11, InProgress=0, PendingWorkers=20/20, Completed=142/197 (72.1%)
+2026-02-25 10:31:23,366 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 923ms
+2026-02-25 10:31:23,532 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/examples/amd/index.html (ext=.html, size=947)
+2026-02-25 10:31:23,636 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=11, active_workers=20/20
+2026-02-25 10:31:23,723 - Knowledge - INFO - Progress: 64.0% | Files: 144/197 | Rate: 1.84 files/sec | Queue: 11
+2026-02-25 10:31:23,724 - Knowledge - INFO - [LLM_CALL] Completed: index.js:chunk1, Duration: 27208ms, PromptTokens: 2998, CompletionTokens: 492, Cost: $0.00050
+2026-02-25 10:31:23,839 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/326185/b6267bb/axios-326185/examples/server.js
+2026-02-25 10:31:24,037 - Knowledge - INFO - [kw1] Queue=7, InProgress=0, PendingWorkers=20/20, Completed=144/197 (73.1%)
+2026-02-25 10:31:24,117 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/lib/defaults/index.js
+2026-02-25 10:31:24,125 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:24,127 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:24,127 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:31:24,185 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:24,187 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:24,191 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:24,195 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:24,196 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:24,231 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:24,232 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:24,232 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:24,238 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:24,239 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:24,263 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/326185/b6267bb/axios-326185/examples/network_enhanced.js
+2026-02-25 10:31:24,361 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=7, active_workers=20/20
+2026-02-25 10:31:24,536 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:24,594 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/core/transformData.js
+2026-02-25 10:31:24,715 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/node/classes/URLSearchParams.js
+2026-02-25 10:31:24,787 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/326185/b6267bb/axios-326185/examples/improved-network-errors.md
+2026-02-25 10:31:24,868 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/cookies.js
+2026-02-25 10:31:24,951 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/formDataToJSON.js
+2026-02-25 10:31:25,078 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/index.js
+2026-02-25 10:31:25,177 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/toURLEncodedForm.js
+2026-02-25 10:31:25,264 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/browser/classes/URLSearchParams.js
+2026-02-25 10:31:25,379 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/core/README.md
+2026-02-25 10:31:25,506 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/isAbsoluteURL.js
+2026-02-25 10:31:25,605 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/combineURLs.js
+2026-02-25 10:31:25,699 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/parseHeaders.js
+2026-02-25 10:31:25,827 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/adapters/http.js
+2026-02-25 10:31:26,011 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-25 10:31:26,131 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/defaults/index.js
+2026-02-25 10:31:26,252 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/core/mergeConfig.js
+2026-02-25 10:31:26,349 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/node/classes/FormData.js
+2026-02-25 10:31:26,525 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/examples/improved-network-errors.md (ext=.md, size=2044)
+2026-02-25 10:31:26,634 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/formDataToStream.js
+2026-02-25 10:31:26,714 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/null.js
+2026-02-25 10:31:26,824 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/callbackify.js
+2026-02-25 10:31:26,934 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/axios.js
+2026-02-25 10:31:27,031 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/browser/classes/Blob.js
+2026-02-25 10:31:27,137 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/core/AxiosHeaders.js
+2026-02-25 10:31:27,242 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/fromDataURI.js
+2026-02-25 10:31:27,463 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/resolveConfig.js
+2026-02-25 10:31:27,589 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/composeSignals.js
+2026-02-25 10:31:27,671 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/adapters/adapters.js
+2026-02-25 10:31:27,791 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/326185/b6267bb/axios-326185/examples/postMultipartFormData/index.html
+2026-02-25 10:31:27,874 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/adapters/fetch.js
+2026-02-25 10:31:27,987 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/core/AxiosError.js
+2026-02-25 10:31:28,137 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/node/index.js
+2026-02-25 10:31:28,214 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/326185/b6267bb/axios-326185/examples/post/server.js
+2026-02-25 10:31:28,385 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/speedometer.js
+2026-02-25 10:31:28,554 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/examples/network_enhanced.js (small file (2281 bytes))
+2026-02-25 10:31:28,565 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/readBlob.js
+2026-02-25 10:31:28,670 - Knowledge - INFO - [LLM_CALL] Completed: client.html:chunk1, Duration: 6171ms, PromptTokens: 8196, CompletionTokens: 59, Cost: $0.00084
+2026-02-25 10:31:28,670 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/isURLSameOrigin.js
+2026-02-25 10:31:28,778 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/SECURITY.md
+2026-02-25 10:31:28,880 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/browser/classes/FormData.js
+2026-02-25 10:31:29,005 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/core/buildFullPath.js
+2026-02-25 10:31:29,104 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/isAxiosError.js
+2026-02-25 10:31:29,192 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/throttle.js
+2026-02-25 10:31:29,269 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/HttpStatusCode.js
+2026-02-25 10:31:29,365 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/utils.js
+2026-02-25 10:31:29,476 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/326185/b6267bb/axios-326185/examples/abort-controller/server.js
+2026-02-25 10:31:29,549 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/adapters/xhr.js
+2026-02-25 10:31:29,667 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/core/InterceptorManager.js
+2026-02-25 10:31:29,766 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/common/utils.js
+2026-02-25 10:31:29,849 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/examples/post/server.js (ext=.js, size=321)
+2026-02-25 10:31:29,943 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/parseProtocol.js
+2026-02-25 10:31:30,035 - Knowledge - INFO - Async storage completed for 4 embeddings
+2026-02-25 10:31:30,125 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/buildURL.js
+2026-02-25 10:31:30,198 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/sandbox/client.html
+2026-02-25 10:31:30,199 - Knowledge - INFO - [LLM_CALL] Completed: toFormData.js:chunk1, Duration: 9379ms, PromptTokens: 3992, CompletionTokens: 702, Cost: $0.00068
+2026-02-25 10:31:30,336 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/bind.js
+2026-02-25 10:31:30,455 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/bower.json
+2026-02-25 10:31:30,552 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/platform/browser/index.js
+2026-02-25 10:31:30,653 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/core/Axios.js
+2026-02-25 10:31:30,726 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/deprecatedMethod.js
+2026-02-25 10:31:30,825 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/validator.js
+2026-02-25 10:31:30,920 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/spread.js
+2026-02-25 10:31:30,997 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/cancel/CanceledError.js
+2026-02-25 10:31:31,077 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/examples/abort-controller/server.js (ext=.js, size=402)
+2026-02-25 10:31:31,189 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/adapters/README.md
+2026-02-25 10:31:31,468 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/326185/b6267bb/axios-326185/examples/post/index.html
+2026-02-25 10:31:32,027 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/toFormData.js
+2026-02-25 10:31:32,040 - Knowledge - INFO - [LLM_CALL] Completed: AxiosTransformStream.js:chunk1, Duration: 10309ms, PromptTokens: 2626, CompletionTokens: 309, Cost: $0.00039
+2026-02-25 10:31:33,361 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/326185/b6267bb/axios-326185/examples/abort-controller/index.html
+2026-02-25 10:31:33,569 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/examples/post/index.html (ext=.html, size=1199)
+2026-02-25 10:31:33,747 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/AxiosTransformStream.js
+2026-02-25 10:31:33,760 - Knowledge - INFO - [LLM_CALL] Completed: index.d.ts:chunk1, Duration: 9633ms, PromptTokens: 11168, CompletionTokens: 681, Cost: $0.00139
+2026-02-25 10:31:33,846 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/326185/b6267bb/axios-326185/examples/all/index.html
+2026-02-25 10:31:33,912 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/326185/b6267bb/axios-326185/examples/postMultipartFormData/server.js
+2026-02-25 10:31:34,082 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/index.d.ts
+2026-02-25 10:31:34,083 - Knowledge - INFO - [LLM_CALL] Completed: server.js:chunk1, Duration: 8130ms, PromptTokens: 2322, CompletionTokens: 332, Cost: $0.00036
+2026-02-25 10:31:34,205 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/examples/all/index.html (ext=.html, size=1289)
+2026-02-25 10:31:34,290 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/examples/postMultipartFormData/server.js (ext=.js, size=240)
+2026-02-25 10:31:34,495 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/sandbox/server.js
+2026-02-25 10:31:34,679 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:31:35,344 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 273, Duration: 0ms
+2026-02-25 10:31:35,536 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/examples/server.js
+2026-02-25 10:31:35,537 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 193ms
+2026-02-25 10:31:35,796 - Knowledge - INFO - Progress: 85.8% | Files: 175/197 | Rate: 1.92 files/sec | Queue: 3
+2026-02-25 10:31:35,969 - Knowledge - INFO - [kw10] Queue=3, InProgress=0, PendingWorkers=20/20, Completed=175/197 (88.8%)
+2026-02-25 10:31:35,971 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 273, Duration: 0ms
+2026-02-25 10:31:36,163 - Knowledge - INFO - Batch sizing: calculated=3, max_allowed=10, queue=3, active_workers=20/20
+2026-02-25 10:31:36,244 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 273ms
+2026-02-25 10:31:36,270 - Knowledge - INFO - [kw19] Queue=3, InProgress=0, PendingWorkers=20/20, Completed=181/197 (91.9%)
+2026-02-25 10:31:36,270 - Knowledge - INFO - [kw8] Queue=3, InProgress=0, PendingWorkers=20/20, Completed=181/197 (91.9%)
+2026-02-25 10:31:36,355 - Knowledge - INFO - [kw6] Queue=3, InProgress=0, PendingWorkers=20/20, Completed=181/197 (91.9%)
+2026-02-25 10:31:36,477 - Knowledge - INFO - Progress: 88.8% | Files: 184/197 | Rate: 2.02 files/sec | Queue: 3
+2026-02-25 10:31:36,510 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:36,510 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:36,532 - Knowledge - INFO - [kw13] Queue=3, InProgress=0, PendingWorkers=20/20, Completed=184/197 (93.4%)
+2026-02-25 10:31:36,542 - Knowledge - INFO - Batch sizing: calculated=3, max_allowed=10, queue=3, active_workers=20/20
+2026-02-25 10:31:36,610 - Knowledge - INFO - Batch sizing: calculated=3, max_allowed=10, queue=3, active_workers=20/20
+2026-02-25 10:31:36,708 - Knowledge - INFO - Async storing batch of 4 embeddings
+2026-02-25 10:31:36,709 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:36,713 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:36,720 - Knowledge - INFO - Batch sizing: calculated=3, max_allowed=10, queue=3, active_workers=16/20
+2026-02-25 10:31:36,833 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:36,835 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:36,915 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/ZlibHeaderTransformStream.js
+2026-02-25 10:31:37,006 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/CONTRIBUTING.md
+2026-02-25 10:31:37,112 - Knowledge - INFO - Batch sizing: calculated=3, max_allowed=10, queue=3, active_workers=12/20
+2026-02-25 10:31:37,373 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/326185/b6267bb/axios-326185/examples/upload/server.js
+2026-02-25 10:31:37,464 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/sandbox/client.js
+2026-02-25 10:31:37,607 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/toFormData.js
+2026-02-25 10:31:37,691 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 274, Duration: 0ms
+2026-02-25 10:31:37,806 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/examples/transform-response/index.html
+2026-02-25 10:31:37,889 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/examples/improved-network-errors.md
+2026-02-25 10:31:37,961 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/README.md
+2026-02-25 10:31:38,040 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/CHANGELOG.md
+2026-02-25 10:31:38,185 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-25 10:31:38,193 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/examples/upload/server.js (ext=.js, size=230)
+2026-02-25 10:31:38,305 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/index.d.ts
+2026-02-25 10:31:38,388 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/progressEventReducer.js
+2026-02-25 10:31:38,473 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 782ms
+2026-02-25 10:31:38,568 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/examples/amd/index.html
+2026-02-25 10:31:38,654 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/examples/post/server.js
+2026-02-25 10:31:38,795 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/estimateDataURLDecodedBytes.js
+2026-02-25 10:31:38,912 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/sandbox/client.html
+2026-02-25 10:31:39,102 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/326185/b6267bb/axios-326185/examples/upload/index.html
+2026-02-25 10:31:39,231 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/examples/get/server.js
+2026-02-25 10:31:39,300 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/trackStream.js
+2026-02-25 10:31:39,380 - Knowledge - INFO - Progress: 96.4% | Files: 190/197 | Rate: 2.02 files/sec | Queue: 0
+2026-02-25 10:31:39,475 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/examples/server.js
+2026-02-25 10:31:39,553 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/examples/post/index.html
+2026-02-25 10:31:39,635 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/AxiosTransformStream.js
+2026-02-25 10:31:39,723 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/sandbox/server.js
+2026-02-25 10:31:39,808 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/examples/upload/index.html (ext=.html, size=1612)
+2026-02-25 10:31:39,896 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/examples/get/index.html
+2026-02-25 10:31:39,960 - Knowledge - INFO - [LLM_CALL] Completed: index.html:chunk1, Duration: 3474ms, PromptTokens: 8524, CompletionTokens: 59, Cost: $0.00088
+2026-02-25 10:31:40,017 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/lib/helpers/AxiosURLSearchParams.js
+2026-02-25 10:31:40,193 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/examples/network_enhanced.js
+2026-02-25 10:31:40,274 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/examples/postMultipartFormData/server.js
+2026-02-25 10:31:40,542 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/326185/b6267bb/axios-326185/examples/README.md
+2026-02-25 10:31:40,731 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/examples/postMultipartFormData/index.html
+2026-02-25 10:31:41,091 - Knowledge - INFO - Fast-tracked /app/data/T0015/326185/b6267bb/axios-326185/examples/README.md (ext=.md, size=212)
+2026-02-25 10:31:41,258 - Knowledge - INFO - Async storage completed for 4 embeddings
+2026-02-25 10:31:41,718 - Knowledge - INFO - done ingest for /app/data/T0015/326185/b6267bb/axios-326185/examples/abort-controller/index.html
+2026-02-25 10:31:42,133 - Knowledge - INFO - Processing batch of 3 files
+2026-02-25 10:31:42,272 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 274, Duration: 1ms
+2026-02-25 10:31:42,359 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/examples/upload/server.js
+2026-02-25 10:31:42,467 - Knowledge - INFO - Processing batch of 4 files
+2026-02-25 10:31:42,469 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 198ms
+2026-02-25 10:31:42,547 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/examples/upload/index.html
+2026-02-25 10:31:42,663 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/examples/postMultipartFormData/index.html
+2026-02-25 10:31:42,779 - Knowledge - INFO - Progress: 99.5% | Files: 197/197 | Rate: 1.99 files/sec | Queue: 0
+2026-02-25 10:31:42,931 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/examples/README.md
+2026-02-25 10:31:43,033 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/examples/abort-controller/server.js
+2026-02-25 10:31:43,337 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/examples/abort-controller/index.html
+2026-02-25 10:31:43,512 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/326185/b6267bb/axios-326185/examples/all/index.html
+2026-02-25 10:31:44,167 - Knowledge - INFO - Knowledge creation complete
+2026-02-25 10:31:44,336 - Knowledge - INFO - ==================================================
+2026-02-25 10:31:44,538 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2026-02-25 10:31:44,729 - Knowledge - INFO - ==================================================
+2026-02-25 10:31:44,922 - Knowledge - INFO - Total processing time: 100.76 seconds (1.68 minutes)
+2026-02-25 10:31:45,120 - Knowledge - INFO - Files processed: 0
+2026-02-25 10:31:45,322 - Knowledge - INFO - Processing rate: 0.00 files/second
+2026-02-25 10:31:45,536 - Knowledge - INFO - 
+[TIME_BREAKDOWN]
+2026-02-25 10:31:45,721 - Knowledge - INFO - File Reading: 0.00s (0.0%)
+2026-02-25 10:31:45,891 - Knowledge - INFO - LLM Processing: 209.92s (208.3%)
+2026-02-25 10:31:46,051 - Knowledge - INFO - MongoDB Operations: 0.00s (0.0%)
+2026-02-25 10:31:46,279 - Knowledge - INFO - Redis Operations: 0.00s (0.0%)
+2026-02-25 10:31:46,522 - Knowledge - INFO - WebSocket Communication: 19.90s (19.8%)
+2026-02-25 10:31:46,711 - Knowledge - INFO - 
+[LLM_STATS]
+2026-02-25 10:31:46,893 - Knowledge - INFO - Total LLM calls: 17
+2026-02-25 10:31:47,084 - Knowledge - INFO - Average LLM response time: 12348ms
+2026-02-25 10:31:47,251 - Knowledge - INFO - Average prompt tokens: 5567.1
+2026-02-25 10:31:47,425 - Knowledge - INFO - Average completion tokens: 433.1
+2026-02-25 10:31:47,632 - Knowledge - INFO - Total prompt tokens: 94640
+2026-02-25 10:31:47,837 - Knowledge - INFO - Total completion tokens: 7362
+2026-02-25 10:31:48,013 - Knowledge - INFO - Total LLM cost: $0.0124
+2026-02-25 10:31:48,220 - Knowledge - INFO - 
+[DATABASE_STATS]
+2026-02-25 10:31:48,411 - Knowledge - INFO - MongoDB operations: 0
+2026-02-25 10:31:48,604 - Knowledge - INFO - Redis operations: 0
+2026-02-25 10:31:48,799 - Knowledge - INFO - 
+[COMMUNICATION_STATS]
+2026-02-25 10:31:48,993 - Knowledge - INFO - WebSocket messages sent: 29
+2026-02-25 10:31:49,211 - Knowledge - INFO - Average message size: 141.9 bytes
+2026-02-25 10:31:49,372 - Knowledge - INFO - 
+[WORKER_STATS]
+2026-02-25 10:31:49,562 - Knowledge - INFO - 
+[FILE_TYPE_STATS]
+2026-02-25 10:31:49,739 - Knowledge - INFO - 
+[SLOWEST_FILES]
+2026-02-25 10:31:49,930 - Knowledge - INFO - ==================================================
+2026-02-25 10:31:50,132 - Knowledge - INFO - ==================================================
+2026-02-25 10:31:50,340 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2026-02-25 10:31:50,528 - Knowledge - INFO - ==================================================
+2026-02-25 10:31:50,733 - Knowledge - INFO - Total processing time: 106.66 seconds (1.78 minutes)
+2026-02-25 10:31:50,951 - Knowledge - INFO - Files processed: 197 of 197
+2026-02-25 10:31:51,135 - Knowledge - INFO - Processing rate: 1.85 files/second
+2026-02-25 10:31:51,294 - Knowledge - INFO - WebSocket messages sent: 14
+2026-02-25 10:31:51,450 - Knowledge - INFO - MongoDB operations: 197
+2026-02-25 10:31:51,679 - Knowledge - INFO - Average MongoDB ops per file: 1.00
+2026-02-25 10:31:51,863 - Knowledge - INFO - LLM costs: $0.0133
+2026-02-25 10:31:52,080 - Knowledge - INFO - Prompt tokens: 100874
+2026-02-25 10:31:52,298 - Knowledge - INFO - Completion tokens: 7996
+2026-02-25 10:31:52,492 - Knowledge - INFO - Updating org costs, total cost: 0.0132858
+2026-02-25 10:31:53,736 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 268, Duration: 0ms
+2026-02-25 10:31:53,896 - Knowledge - INFO - Saving knowledge to Redis...
+2026-02-25 10:31:54,278 - Knowledge - INFO - Knowledge saved to Redis successfully
