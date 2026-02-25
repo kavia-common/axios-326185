@@ -14,3 +14,4 @@ backup/
 .env
 dist/
 .vscode/
+.file_activity_report.json
